@@ -16,6 +16,13 @@ function calculateTheChange (myNote, fries) {
 const change2 = calculateTheChange(150, 15);
 console.log(`R150 - R15 for the fries leaves me with R${change2} change.`);
 
+function calculateTheChange (myNote, coke) {
+    const change3 = myNote - coke;
+    return change3;
+}
+const change3 = calculateTheChange(135, 13);
+console.log(`R135 - R13 for the coke leaves me with R${change3} change.`);
+
 
 
 
