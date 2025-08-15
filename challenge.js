@@ -1,6 +1,9 @@
 // task: You have a R200.00 note which you can spend at the shop, use a variable to capture the total and calculate the change by using functions for the calculations.
 // requirements: Choose at least 4 items that you would like to purchase. Remember, you only have a R200 note and need to calculate the change that you will receive after you have purchased the items.
 // items: burger R50, fries R15, coke R13 and ice cream for R20.
+// inputs: my note R200, burger R50, fries R15, coke R13, and ice cream R20.
+// aciton: my note minus chosen items to calculate change.
+// output: change.
 
 function calculateTheChange (myNote, burger) {
     const change = myNote - burger;
